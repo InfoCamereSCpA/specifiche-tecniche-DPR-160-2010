@@ -1018,7 +1018,6 @@ components:
                 - cui
                 - instance_descriptor_version
                 - event
-                - requester_administration
             properties:
                 cui:
                     $ref: "#/components/schemas/cui"
